@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+@import "@ttdk-design-system/library-react/theme/tokens.css";
+@import "./styles/docs.css";
+@import "./styles/landing.css";
+@import "./styles/sonner.css";
